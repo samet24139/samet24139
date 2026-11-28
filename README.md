@@ -1,16 +1,16 @@
-## Hi there 👋
+# Merhaba, ben Samet Yetişkin! 👋
 
-<!--
-**samet24139/samet24139** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Bursa Uludağ Üniversitesi** Bilgisayar Mühendisliği 1. sınıf öğrencisiyim. Yazılım geliştirme, algoritmalar ve modern teknolojiler üzerine kendimi geliştiriyorum.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 Hakkımda
+- 🔭 Şu anda **Bilgisayar Mühendisliği** temel derslerine ve programlama mantığına odaklanıyorum.
+- 🌱 Algoritma tasarımı, veri yapıları ve yazılım geliştirme süreçleri üzerine öğrenmeye devam ediyorum.
+- 🎯 Hedefim; üniversite hayatım boyunca çeşitli projeler üreterek kendimi hem teorik hem de pratik anlamda donanımlı bir mühendis olarak yetiştirmek.
+
+---
+
+### 📫 İletişim
+- **LinkedIn:** [[://linkedin.com](https://linkedin.com)](https://www.linkedin.com/in/samet-y-117867315/)
+- **E-posta:** axi-samet@yandex.com
